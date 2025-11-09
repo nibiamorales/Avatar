@@ -1,0 +1,16 @@
+com\mycompany\avatar\interfaces\IMaestroTierra.class
+com\mycompany\avatar\Sokka.class
+com\mycompany\avatar\interfaces\IMaestroAgua.class
+com\mycompany\avatar\Zuko.class
+com\mycompany\avatar\Personaje.class
+com\mycompany\avatar\interfaces\IMaestroFuego.class
+com\mycompany\avatar\Toph.class
+com\mycompany\avatar\Iroh.class
+com\mycompany\avatar\interfaces\ISabio.class
+com\mycompany\avatar\Katara.class
+com\mycompany\avatar\Avatar.class
+com\mycompany\avatar\interfaces\IEstratega.class
+com\mycompany\avatar\ReunionEquipoAvatar.class
+com\mycompany\avatar\Aang.class
+com\mycompany\avatar\MaestroUnelemento.class
+com\mycompany\avatar\interfaces\IMaestroAire.class
